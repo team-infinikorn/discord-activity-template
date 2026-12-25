@@ -5,7 +5,7 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "dev": "node init && npm start"
+    "dev": "npm start"
   },
   "keywords": [],
   "author": "",
